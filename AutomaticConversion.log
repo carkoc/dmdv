@@ -1,0 +1,15 @@
+op_bias_prj.lpi Note: Added defines -dBorland -dVer150 -dDelphi7 -dCompiler6_Up -dPUREPASCAL in custom options
+ Progress: Alle Unit-Dateien gefunden
+op_bias_prj.lpr(1,21) Note: Added MODE Delphi syntax modifier after unit name.
+ : 
+ : *** Wandle zum Projekt/Package gehörende Unit-Dateien um ***
+op_bias.pas Note: Kodierung von cp1252 zu UTF-8 geändert
+op_bias.pas Note: Kodierung von cp1252 zu UTF-8 geändert
+op_bias.pas Note: Unit "Windows" mit "LCLIntf, LCLType, LMessages" im uses Abschnitt ersetzt.
+op_bias.pas(1,14) Note: Added MODE Delphi syntax modifier after unit name.
+ : 
+ : *** Repariere verwendete Units und Formulardateien ... ***
+op_bias.pas Note: Eigenschaft "OEMConvert" entfernt.
+op_bias.pas Note: Eigenschaft "TextHeight" entfernt.
+ Progress: Konvertierung benötigte: 00:00:01
+ : Umwandlung ist fertig.
